@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:kickoffastu/bottom_nav.dart';
 import 'package:kickoffastu/home_page.dart';
 
 void main() {
@@ -13,7 +14,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'KICK-OFF',
-      home: HomePage(),
+      home: MyBottomNavBar(),
     );
   }
 }
