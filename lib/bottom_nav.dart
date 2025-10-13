@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:kickoffastu/screens/teams/page.dart';
 
 class MyBottomNavBar extends StatefulWidget {
   const MyBottomNavBar({super.key});
@@ -13,7 +14,7 @@ class _MyBottomNavBarState extends State<MyBottomNavBar> {
   final List<Widget> _pages = [
     Center(child: Text('Home / Dashboard')),
     Center(child: Text('Tournaments')),
-    Center(child: Text('Teams')),
+    TeamPage(),
   ];
 
   void _onItemTapped(int index) {
@@ -25,10 +26,11 @@ class _MyBottomNavBarState extends State<MyBottomNavBar> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: const Color(0xff101a22),
       body: _pages[_selectedIndex],
       bottomNavigationBar: Container(
         decoration: BoxDecoration(
-          color: Colors.white,
+          color: const Color(0xff101a22),
           boxShadow: [
             BoxShadow(
               color: Colors.black12,
