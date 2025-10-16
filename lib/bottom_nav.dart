@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:kickoffastu/screens/teams/page.dart';
+import 'package:kickoffastu/screens/tournaments/page.dart';
 
 class MyBottomNavBar extends StatefulWidget {
   const MyBottomNavBar({super.key});
@@ -13,7 +14,7 @@ class _MyBottomNavBarState extends State<MyBottomNavBar> {
 
   final List<Widget> _pages = [
     Center(child: Text('Home / Dashboard')),
-    Center(child: Text('Tournaments')),
+    TournamentPage(),
     TeamPage(),
   ];
 
