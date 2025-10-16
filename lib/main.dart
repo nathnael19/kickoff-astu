@@ -13,6 +13,13 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'KICK-OFF',
+      theme: ThemeData(
+        scaffoldBackgroundColor: const Color(0xff101a22),
+        appBarTheme: AppBarTheme(
+          backgroundColor: const Color(0xff101a22),
+          foregroundColor: Colors.white,
+        ),
+      ),
       home: MyBottomNavBar(),
     );
   }
