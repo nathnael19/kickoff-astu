@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:kickoffastu/screens/news/page.dart';
 import 'package:kickoffastu/screens/teams/page.dart';
 import 'package:kickoffastu/screens/tournaments/page.dart';
 
@@ -16,6 +17,7 @@ class _MyBottomNavBarState extends State<MyBottomNavBar> {
     Center(child: Text('Home / Dashboard')),
     TournamentPage(),
     TeamPage(),
+    NewsPage(),
   ];
 
   void _onItemTapped(int index) {
@@ -61,6 +63,10 @@ class _MyBottomNavBarState extends State<MyBottomNavBar> {
               label: 'Tournaments',
             ),
             BottomNavigationBarItem(icon: Icon(Icons.group), label: 'Teams'),
+            BottomNavigationBarItem(
+              icon: Icon(Icons.newspaper_rounded),
+              label: 'News',
+            ),
           ],
         ),
       ),
